@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35004.147
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.Web", "NextHire.Web\NextHire.Web.csproj", "{6086F65E-2276-4866-A39D-8FE1DFD874A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.API", "NextHire.API\NextHire.API.csproj", "{719F2711-B52A-4224-BC98-D96F9A2B3343}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.Core", "NextHire.Core\NextHire.Core.csproj", "{6998882E-FC4E-45FB-8DFB-F843EF5F2D95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.Application", "NextHire.Application\NextHire.Application.csproj", "{13F720EA-4759-4A69-B54C-E7A27074C077}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.Infrastructure", "NextHire.Infrastructure\NextHire.Infrastructure.csproj", "{DE8590CF-118E-494D-B962-E7EEE970C9CB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextHire.Tests", "NextHire.Tests\NextHire.Tests.csproj", "{225F2836-F48B-449B-8BB9-1EEF238C777E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6086F65E-2276-4866-A39D-8FE1DFD874A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6086F65E-2276-4866-A39D-8FE1DFD874A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6086F65E-2276-4866-A39D-8FE1DFD874A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6086F65E-2276-4866-A39D-8FE1DFD874A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{719F2711-B52A-4224-BC98-D96F9A2B3343}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{719F2711-B52A-4224-BC98-D96F9A2B3343}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{719F2711-B52A-4224-BC98-D96F9A2B3343}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{719F2711-B52A-4224-BC98-D96F9A2B3343}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6998882E-FC4E-45FB-8DFB-F843EF5F2D95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6998882E-FC4E-45FB-8DFB-F843EF5F2D95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6998882E-FC4E-45FB-8DFB-F843EF5F2D95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6998882E-FC4E-45FB-8DFB-F843EF5F2D95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13F720EA-4759-4A69-B54C-E7A27074C077}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13F720EA-4759-4A69-B54C-E7A27074C077}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13F720EA-4759-4A69-B54C-E7A27074C077}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13F720EA-4759-4A69-B54C-E7A27074C077}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE8590CF-118E-494D-B962-E7EEE970C9CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE8590CF-118E-494D-B962-E7EEE970C9CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE8590CF-118E-494D-B962-E7EEE970C9CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE8590CF-118E-494D-B962-E7EEE970C9CB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{225F2836-F48B-449B-8BB9-1EEF238C777E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{225F2836-F48B-449B-8BB9-1EEF238C777E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{225F2836-F48B-449B-8BB9-1EEF238C777E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{225F2836-F48B-449B-8BB9-1EEF238C777E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1AEB7639-E9C6-40EF-8A2C-DF249D10F32A}
+	EndGlobalSection
+EndGlobal
